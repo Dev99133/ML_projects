@@ -1,0 +1,76 @@
+{
+  "features": [
+    "area_sqft",
+    "bedrooms",
+    "bathrooms",
+    "location_score",
+    "property_age",
+    "distance_city_km",
+    "near_school",
+    "near_metro",
+    "crime_rate_index",
+    "sale_year",
+    "sale_month"
+  ],
+  "best_model": "SVR - RBF kernel (tuned)",
+  "ranges": {
+    "area_sqft": [
+      500.0,
+      3776.0,
+      1700.5
+    ],
+    "bedrooms": [
+      1.0,
+      7.0,
+      3.0
+    ],
+    "bathrooms": [
+      1.0,
+      6.0,
+      3.0
+    ],
+    "location_score": [
+      1.0,
+      10.0,
+      6.5
+    ],
+    "property_age": [
+      1.0,
+      80.0,
+      20.0
+    ],
+    "distance_city_km": [
+      1.0,
+      38.7,
+      13.0
+    ],
+    "near_school": [
+      0.0,
+      1.0,
+      1.0
+    ],
+    "near_metro": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "crime_rate_index": [
+      0.5,
+      12.0,
+      4.22
+    ],
+    "sale_year": [
+      2010.0,
+      2023.0,
+      2016.0
+    ],
+    "sale_month": [
+      1.0,
+      12.0,
+      6.0
+    ]
+  },
+  "test_r2": 0.9365383280299561,
+  "test_rmse": 2260729.19590895,
+  "test_mae": 1659968.8788922438
+}
